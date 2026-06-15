@@ -1,0 +1,24 @@
+# Binaries
+jvm
+jvm.exe
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test output
+*.test
+
+# Go module cache (not normally committed, but sometimes useful)
+pkg/
+
+# Local config
+.env
